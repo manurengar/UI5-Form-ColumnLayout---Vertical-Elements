@@ -1,0 +1,115 @@
+<mvc:View
+	controllerName="mrg.strada.controller.Main"
+	displayBlock="true"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns:core="sap.ui.core"
+	xmlns:l="sap.ui.layout"
+  xmlns:f="sap.ui.layout.form"
+	core:require="{
+		formatter: 'mrg/strada/model/formatter'
+	}">
+  <VBox class="sapUiSmallMargin">
+    <f:Form id="FormChange" editable="true">
+      <f:title>
+        <core:Title text="Supplier"></core:Title>
+      </f:title>
+      <f:layout>
+        <f:ColumnLayout labelCellsLarge="1"  
+				                columnsM="1" columnsL="1" columnsXL="1" 
+												emptyCellsLarge="8"></f:ColumnLayout>
+      </f:layout>
+      <f:formContainers>
+        <f:FormContainer title="Address">
+          <f:formElements>
+            <f:FormElement label="Name">
+              <f:fields>
+                <Input value="{SupplierName}" id="name"></Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Address">
+              <f:fields>
+                <Input value="{Street}"></Input>
+                <Input value="{HouseNumber}">
+                  <layoutData>
+                    <f:ColumnElementData cellsSmall="2" cellsLarge="1"></f:ColumnElementData>
+                  </layoutData>
+                </Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="ZIP Code/City">
+              <f:fields>
+                <Input value="{ZIPCode}">
+                  <layoutData>
+                    <f:ColumnElementData cellsSmall="3" cellsLarge="2"></f:ColumnElementData>
+                  </layoutData>
+                </Input>
+                <Input value="{City}"></Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Country">
+              <f:fields>
+                <Select id="country" selectedKey="{Country}">
+                  <items>
+                    <core:Item text="England" key="England"></core:Item>
+                    <core:Item text="Germany" key="Germany"></core:Item>
+                    <core:Item text="USA" key="USA"></core:Item>
+                  </items>
+                </Select>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Web">
+              <f:fields>
+                <Input value="{Url}"></Input>
+              </f:fields>
+            </f:FormElement>
+          </f:formElements>
+        </f:FormContainer>
+        <f:FormContainer title="Contact">
+          <f:formElements>
+            <f:FormElement label="Twitter">
+              <f:fields>
+                <Input value="{Twitter}"></Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Email">
+              <f:fields>
+                <Input value="{Email}"></Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Telph.">
+              <f:fields>
+                <Input value="{Tel}"></Input>
+              </f:fields>
+            </f:FormElement>
+          </f:formElements>
+        </f:FormContainer>
+        <f:FormContainer title="Others">
+          <f:formElements>
+            <f:FormElement label="SMS">
+              <f:fields>
+                <Input value="{Sms}"></Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Mobile">
+              <f:fields>
+                <Input value="{Mobile}"></Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Pager">
+              <f:fields>
+                <Input value="{Pager}" type="Tel"></Input>
+              </f:fields>
+            </f:FormElement>
+            <f:FormElement label="Fax">
+              <f:fields>
+                <Input value="{Street}" type="Tel"></Input>
+              </f:fields>
+            </f:FormElement>
+          </f:formElements>
+        </f:FormContainer>
+      </f:formContainers>
+    </f:Form>
+  </VBox>
+
+</mvc:View>
